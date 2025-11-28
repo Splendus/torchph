@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "torchph"
+version = "0.0.0"
+description = "Persistent homology utilities for PyTorch"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+authors = [{ name = "C Hofer" }]
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["torchph*"]
+exclude = ["tests*", "docs*", "docs_src*", "pershom_dev*"]
